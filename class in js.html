@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>
+
+        class in JS
+
+    </title>
+
+    <style>
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <script>
+
+        class car {
+
+            constructor(brand, model, year) {
+
+                this.brand = brand;
+
+                this.model = model;
+
+                this.year = year;
+
+            }
+
+            displayinfo() {
+
+                document.write("Brand", this.brand);
+
+                document.write("Model", this.model);
+
+                document.write("Year", this.year);
+
+            }
+
+        }
+
+        // 1.create class
+
+        // 2. create class object(outside of the class)
+
+        //create object of car class
+
+        const car1 = new car("Honda", "Civic", 2022);
+
+        car1.displayinfo();
+
+        class Socialmediauser {
+
+            constructor(name, username, followers) {
+
+                this.name = name;
+
+                this.username = username;
+
+                this.followers = followers;
+
+            }
+
+            postStatus(status) {
+
+                document.write('Profile Name: ', this.name);
+
+                document.write("<br>");
+
+                document.write('Profile status: ', status);
+
+                document.write("<br>");
+
+            }
+
+            follow(count) {
+
+                this.followers = this.followers + count;
+
+                document.write(this.name + "gained" + count + " followers! Now has " + this.followers + "<br>");
+
+            }
+
+            displayinfo() {
+
+                document.write('profile: <br>');
+
+                document.write("Name: ", this.name + "<br>");
+
+                document.write('Username: ', this.username + "<br>");
+
+                document.write('Followers: ', this.followers + "<br>");
+
+            }
+
+        }
+
+        var user1 = new Socialmediauser("Zubair", "Zubair_2025", 120);
+
+        var user2 = new Socialmediauser("Muhtashim", "Muhtashim_25", 180);
+
+        user1.displayinfo();
+
+        user1.postStatus('Just join this App!!!');
+
+        user1.follow(20);
+
+        document.write("<hr>");
+
+        user2.displayinfo();
+
+        user2.postStatus('Good Night friend!!!');
+
+        user2.follow(60);
+
+    </script>
+
+</body>
+
+</html>
